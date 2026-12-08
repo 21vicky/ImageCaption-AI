@@ -45,6 +45,18 @@ ImageCaption-AI/
 └── README.md
 ```
 
+## 📸 Application Screenshots
+
+### 🏠 Home Page
+![ImageCaption AI Home](assets/home.png)
+
+### 🤖 Generated Image Caption
+![Generated Caption](assets/caption-result.png)
+
+### 📥 Caption Results
+![Caption Results](assets/results.png)
+
+
 ## ⚙️ Installation & Setup
 
 ### 1. Clone the repository
