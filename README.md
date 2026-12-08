@@ -4,13 +4,13 @@ An AI-powered Image Captioning application that uses **Salesforce BLIP (Bootstra
 
 ## 🚀 Features
 
-- Upload images in JPG, JPEG, PNG, and WEBP formats.
-- Generate AI-powered image captions.
-- Preview uploaded images.
-- Copy generated captions.
-- Download captions as TXT files.
-- Interactive Streamlit interface with a modern dark theme.
-- GPU acceleration when CUDA is available.
+- 📤 Upload images in JPG, JPEG, PNG, and WEBP formats.
+- 🤖 Generate AI-powered image captions.
+- 🖼️ Preview uploaded images.
+- 📋 Copy generated captions.
+- 💾 Download captions as TXT files.
+- 🎨 Interactive Streamlit interface with a modern dark theme.
+- ⚡ GPU acceleration when CUDA is available.
 
 ## 🧠 AI Model
 
@@ -20,7 +20,7 @@ An AI-powered Image Captioning application that uses **Salesforce BLIP (Bootstra
 | Model ID | `Salesforce/blip-image-captioning-base` |
 | Framework | Hugging Face Transformers |
 | Deep Learning | PyTorch |
-| Task | Image-to-Text |
+| Task | Image-to-Text Generation |
 
 ## 🛠️ Tech Stack
 
@@ -34,6 +34,10 @@ An AI-powered Image Captioning application that uses **Salesforce BLIP (Bootstra
 
 ```text
 ImageCaption-AI/
+│
+├── .github/
+│   └── workflows/
+│       └── ci.yml
 │
 ├── app.py
 ├── caption_engine.py
@@ -86,7 +90,9 @@ The pretrained BLIP model will be downloaded automatically on its first run.
 4. The model generates a natural-language caption.
 5. View, copy, or download the generated caption.
 
+## 🧠 Project Workflow Mind Map
 
+```mermaid
 flowchart TD
     A["🖼️ ImageCaption-AI"] --> B["📤 Upload Image"]
     B --> C["🧠 BLIP Processor"]
@@ -96,23 +102,52 @@ flowchart TD
     F --> G["📥 Copy Caption"]
     F --> H["💾 Download TXT"]
 
-    I["⚙️ GitHub Actions CI"] --> J["📦 Checkout Repository"]
-    J --> K["🐍 Setup Python 3.11"]
-    K --> L["🔍 Python Syntax Check"]
-    L --> M["📄 Requirements Check"]
-    M --> N["✅ Workflow Complete"]
-
     style A fill:#2563eb,color:#fff
     style D fill:#7c3aed,color:#fff
-    style N fill:#15803d,color:#fff
+    style F fill:#0891b2,color:#fff
+```
 
-## 💡 Applications
+## ⚙️ GitHub Actions CI Workflow
 
-- Accessibility and image descriptions.
-- E-commerce product descriptions.
-- Digital image organization.
-- Content creation and social media.
-- Image search and metadata generation.
+This project includes a GitHub Actions workflow that automatically checks Python syntax and verifies the requirements file.
+
+### Workflow Mind Map
+
+```mermaid
+flowchart TD
+    A["🚀 GitHub Actions CI"] --> B{"Trigger Event"}
+    B --> C["Push to main"]
+    B --> D["Pull Request"]
+    B --> E["Manual Trigger"]
+
+    C --> F["📦 Checkout Repository"]
+    D --> F
+    E --> F
+
+    F --> G["🐍 Setup Python 3.11"]
+    G --> H["🔍 Python Syntax Check"]
+    H --> I["📄 Requirements File Check"]
+    I --> J["✅ Workflow Complete"]
+
+    style A fill:#2563eb,color:#fff
+    style H fill:#7c3aed,color:#fff
+    style J fill:#15803d,color:#fff
+```
+
+### Automated Checks
+
+- Repository checkout.
+- Python 3.11 environment setup.
+- Python syntax validation using `py_compile`.
+- Verification that `requirements.txt` exists.
+
+## 💡 Real-World Applications
+
+- ♿ Accessibility and image descriptions.
+- 🛒 E-commerce product descriptions.
+- 🗂️ Digital image organization.
+- 📱 Content creation and social media.
+- 🔎 Image search and metadata generation.
 
 ## 📚 Concepts Learned
 
@@ -122,12 +157,15 @@ flowchart TD
 - Transformer Architecture
 - Transfer Learning
 - Deep Learning Inference
+- Hugging Face Model Integration
+- GitHub Actions and CI
 
 ## 👨‍💻 Developer
 
 **Vignesh U.**
 
-GitHub: [@21vicky](https://github.com/21vicky)
+- GitHub: [@21vicky](https://github.com/21vicky)
+- Repository: [ImageCaption-AI](https://github.com/21vicky/ImageCaption-AI)
 
 ---
 
