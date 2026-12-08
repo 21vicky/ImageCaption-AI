@@ -86,6 +86,26 @@ The pretrained BLIP model will be downloaded automatically on its first run.
 4. The model generates a natural-language caption.
 5. View, copy, or download the generated caption.
 
+
+flowchart TD
+    A["🖼️ ImageCaption-AI"] --> B["📤 Upload Image"]
+    B --> C["🧠 BLIP Processor"]
+    C --> D["🤖 BLIP Base Model"]
+    D --> E["✍️ Generate Caption"]
+    E --> F["📋 Display Caption"]
+    F --> G["📥 Copy Caption"]
+    F --> H["💾 Download TXT"]
+
+    I["⚙️ GitHub Actions CI"] --> J["📦 Checkout Repository"]
+    J --> K["🐍 Setup Python 3.11"]
+    K --> L["🔍 Python Syntax Check"]
+    L --> M["📄 Requirements Check"]
+    M --> N["✅ Workflow Complete"]
+
+    style A fill:#2563eb,color:#fff
+    style D fill:#7c3aed,color:#fff
+    style N fill:#15803d,color:#fff
+
 ## 💡 Applications
 
 - Accessibility and image descriptions.
